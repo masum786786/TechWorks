@@ -15,7 +15,6 @@ export const COMPANY_INFO = {
     activeClients: '15+',
   },
   socialLinks: {
-    github: 'https://github.com/masum786786',
     linkedin: 'https://www.linkedin.com/in/masum-raza',
     youtube: 'https://youtube.com/@techworks-n2h',
     instagram: 'https://www.instagram.com/the_tech_works',
