@@ -33,4 +33,18 @@ export interface ServiceItem {
   features: string[];
   iconName: string;
   badge?: string;
+  image?: string;
+  detailId?: string;
+}
+
+export interface ServiceDetailItem {
+  id: string;
+  title: string;
+  category: string;
+  subtitle: string;
+  description: string;
+  image: string;
+  features: string[];
+  deliverables: string[];
+  preset: string;
 }

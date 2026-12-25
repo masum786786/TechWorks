@@ -144,7 +144,7 @@ export const Projects: React.FC<ProjectsProps> = ({
           {PROJECTS.map((project, index) => (
             <div
               key={project.id}
-              className="project-card-slide flex-none w-[88vw] sm:w-[380px] lg:w-[410px] snap-start bg-white rounded-2xl border border-[#D9DDE1] hover:border-[#3A3F44] overflow-hidden flex flex-col justify-between transition-all duration-300 hover:shadow-xl hover:-translate-y-1.5 group select-none"
+              className="project-card-slide flex-none w-[85vw] max-w-[410px] sm:w-[380px] lg:w-[410px] snap-start bg-white rounded-3xl border border-[#E4E7EB] hover:border-[#B8860B] overflow-hidden shadow-sm flex flex-col justify-between transition-all duration-300 hover:shadow-xl hover:-translate-y-1.5 group select-none"
             >
               <div>
                 {/* Image Container */}
@@ -185,7 +185,7 @@ export const Projects: React.FC<ProjectsProps> = ({
 
                 {/* Content */}
                 <div className="p-6">
-                  <h3 className="text-xl font-bold text-[#222222] group-hover:text-[#3A3F44] transition-colors mb-2.5 line-clamp-1">
+                  <h3 className="text-xl font-bold text-[#222222] group-hover:text-[#3A3F44] transition-colors mb-2.5 line-clamp-2">
                     {project.title}
                   </h3>
                   <p className="text-sm text-[#555555] leading-relaxed mb-5 line-clamp-3">
@@ -195,7 +195,7 @@ export const Projects: React.FC<ProjectsProps> = ({
                   {/* Metrics Banner */}
                   <div className="px-3.5 py-2.5 rounded-xl bg-[#F5F6F7] border border-[#EEF0F2] text-xs font-semibold text-[#3A3F44] flex items-center gap-2 group-hover:border-[#D9DDE1] transition-colors">
                     <Sparkles className="w-4 h-4 text-[#B8860B] shrink-0" />
-                    <span className="truncate">{project.metrics}</span>
+                    <span className="line-clamp-2">{project.metrics}</span>
                   </div>
                 </div>
               </div>

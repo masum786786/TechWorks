@@ -36,7 +36,7 @@ export const Hero: React.FC<HeroProps> = ({ onStartProject, onExploreProjects })
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#B8860B] opacity-75"></span>
               <span className="relative inline-flex rounded-full h-2 w-2 bg-[#B8860B]"></span>
             </span>
-            <span className="text-[#B8860B] font-bold tracking-wide uppercase text-[11px]">Engineering Excellence</span>
+            <span className="text-[#B8860B] font-bold tracking-wide uppercase text-[11px]">Build • Grow • Sell</span>
             <span className="text-gray-400">|</span>
             <span>10+ Commercial Projects Delivered</span>
           </div>
@@ -45,15 +45,15 @@ export const Hero: React.FC<HeroProps> = ({ onStartProject, onExploreProjects })
         {/* Global Hero Title */}
         <div className="text-center max-w-4xl mx-auto mb-10">
           <h1 className="text-4xl sm:text-6xl lg:text-7xl font-extrabold text-white tracking-tight leading-[1.12] mb-6">
-            We architect and build{' '}
+            We build software, then{' '}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-white via-gray-100 to-[#B8860B]">
-              next-generation
+              grow it with
             </span>{' '}
-            software, apps & AI systems.
+            performance marketing.
           </h1>
 
           <p className="text-base sm:text-xl text-gray-300 leading-relaxed max-w-2xl mx-auto font-normal">
-            TechWorks delivers custom enterprise web platforms, native Android applications, scalable cloud infrastructure, and autonomous AI agents for high-growth businesses.
+            Custom software, websites and Android apps — grown with Meta & Google Ads, e-commerce on every major platform, AI services and digital marketing for ambitious brands in India and worldwide.
           </p>
         </div>
 
@@ -86,28 +86,28 @@ export const Hero: React.FC<HeroProps> = ({ onStartProject, onExploreProjects })
                   Core Specializations
                 </div>
                 <h3 className="text-2xl sm:text-3xl font-extrabold text-[#222222] tracking-tight">
-                  Turnkey Digital Systems Built for Scale
+                  One Partner to Build, Grow & Sell
                 </h3>
                 <p className="text-sm text-[#555555] leading-relaxed">
-                  From commercial healthcare booking platforms and field service dispatch software to multi-warehouse inventory systems and private LLM copilots.
+                  From ERP and healthcare platforms to ad campaigns, marketplace stores and private AI copilots — engineering and growth in one accountable team.
                 </p>
 
-                <div className="grid grid-cols-2 gap-3 pt-2 text-xs font-semibold text-[#3A3F44]">
+                <div className="grid grid-cols-1 min-[420px]:grid-cols-2 gap-3 pt-2 text-xs font-semibold text-[#3A3F44]">
                   <div className="flex items-center gap-2">
                     <CheckCircle2 className="w-4 h-4 text-[#B8860B]" />
-                    <span>Web & Android Apps</span>
+                    <span>Software, Web & Android</span>
                   </div>
                   <div className="flex items-center gap-2">
                     <CheckCircle2 className="w-4 h-4 text-[#B8860B]" />
-                    <span>AI & LLM Fine-Tuning</span>
+                    <span>Performance Marketing</span>
                   </div>
                   <div className="flex items-center gap-2">
                     <CheckCircle2 className="w-4 h-4 text-[#B8860B]" />
-                    <span>SEO & Meta Ad Funnels</span>
+                    <span>E-commerce — All Platforms</span>
                   </div>
                   <div className="flex items-center gap-2">
                     <CheckCircle2 className="w-4 h-4 text-[#B8860B]" />
-                    <span>24/7 Managed IT Support</span>
+                    <span>AI Services & Digital Marketing</span>
                   </div>
                 </div>
               </div>
@@ -124,17 +124,17 @@ export const Hero: React.FC<HeroProps> = ({ onStartProject, onExploreProjects })
                   </span>
                 </div>
 
-                <div className="grid grid-cols-3 gap-3 text-center py-2">
+                <div className="grid grid-cols-3 gap-2 sm:gap-3 text-center py-2">
                   <div className="p-3 bg-white rounded-xl border border-[#EEF0F2]">
-                    <div className="text-2xl font-extrabold text-[#222222]">10+</div>
+                    <div className="text-xl sm:text-2xl font-extrabold text-[#222222]">10+</div>
                     <div className="text-[10px] uppercase font-bold text-[#8A8F94] mt-0.5">Commercial Deliveries</div>
                   </div>
                   <div className="p-3 bg-white rounded-xl border border-[#EEF0F2]">
-                    <div className="text-2xl font-extrabold text-[#222222]">99.9%</div>
+                    <div className="text-xl sm:text-2xl font-extrabold text-[#222222]">99.9%</div>
                     <div className="text-[10px] uppercase font-bold text-[#8A8F94] mt-0.5">Uptime SLA</div>
                   </div>
                   <div className="p-3 bg-white rounded-xl border border-[#EEF0F2]">
-                    <div className="text-2xl font-extrabold text-[#222222]">2-4h</div>
+                    <div className="text-xl sm:text-2xl font-extrabold text-[#222222]">2-4h</div>
                     <div className="text-[10px] uppercase font-bold text-[#8A8F94] mt-0.5">Fast Response</div>
                   </div>
                 </div>

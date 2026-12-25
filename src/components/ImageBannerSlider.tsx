@@ -21,59 +21,44 @@ interface BannerSlide {
 
 const BANNER_SLIDES: BannerSlide[] = [
   {
-    id: 's1',
-    badge: 'Enterprise Software & Cloud Platforms',
-    title: 'Custom High-Performance',
-    highlight: 'Software & Cloud Engineering',
-    description: 'Bespoke ERPs, real-time dispatch systems, and microservices engineered for flawless scalability and 99.9% uptime.',
+    id: 's1', badge: 'Software Development',
+    title: 'Custom High-Performance', highlight: 'Software & Cloud Engineering',
+    description: 'Bespoke ERPs, real-time dispatch systems, websites and Android apps engineered for flawless scalability and 99.9% uptime.',
     image: 'https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=1600&q=80',
-    metric: '10+',
-    metricLabel: 'Commercial Deliveries',
-    features: ['Custom Enterprise ERP', 'Cloud Infrastructure', 'Microservices Architecture'],
+    metric: '10+', metricLabel: 'Commercial Deliveries',
+    features: ['Custom Software & ERP', 'Websites & Android Apps', 'Cloud Infrastructure'],
   },
   {
-    id: 's2',
-    badge: 'Mobile & Web Apps',
-    title: 'Native Android Apps &',
-    highlight: 'Next-Gen Web Platforms',
-    description: 'Intuitive Play Store mobile apps and lightning-fast web applications built for high conversion and user retention.',
-    image: 'https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1600&q=80',
-    metric: '99.4%',
-    metricLabel: 'Client Satisfaction',
-    features: ['Android Mobile Apps', 'React & Next.js SPAs', 'Sub-second Response Times'],
+    id: 's2', badge: 'Performance Marketing',
+    title: 'Meta & Google Ads That', highlight: 'Turn Clicks Into Customers',
+    description: 'Full-funnel lead and sales campaigns with Pixel, CAPI and GA4 tracking, creative testing and clear weekly reporting.',
+    image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1600&q=80',
+    metric: 'Meta + Google', metricLabel: 'Full-Funnel Campaigns',
+    features: ['Meta Ads', 'Google Ads', 'Lead Generation & ROAS'],
   },
   {
-    id: 's3',
-    badge: 'Artificial Intelligence & LLMs',
-    title: 'Autonomous AI Agents &',
-    highlight: 'Private LLM Integration',
+    id: 's3', badge: 'E-commerce — All Platforms',
+    title: 'Sell on Flipkart, Amazon,', highlight: 'JioMart, Meesho & Myntra',
+    description: 'Marketplace seller setup and growth, plus your own Shopify, WooCommerce or custom store — one team for every platform.',
+    image: 'https://images.unsplash.com/photo-1472851294608-062f824d29cc?auto=format&fit=crop&w=1600&q=80',
+    metric: '9+', metricLabel: 'Platforms Supported',
+    features: ['Flipkart & Amazon', 'JioMart, Meesho & KiranaStore', 'Shopify & WooCommerce'],
+  },
+  {
+    id: 's4', badge: 'Artificial Intelligence & LLMs',
+    title: 'Autonomous AI Agents &', highlight: 'Private LLM Integration',
     description: 'Empower your enterprise with retrieval-augmented generation (RAG), customized Gemini/GPT models, and smart automation.',
     image: 'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1600&q=80',
-    metric: '24/7',
-    metricLabel: 'Intelligent AI Operations',
+    metric: '24/7', metricLabel: 'Intelligent AI Operations',
     features: ['Custom LLM Fine-Tuning', 'Enterprise RAG Systems', 'Process Automation'],
   },
   {
-    id: 's4',
-    badge: 'SEO & Growth Marketing',
-    title: 'High-Converting Meta Ads &',
-    highlight: 'Top Google SEO Funnels',
-    description: 'Data-driven customer acquisition delivering consistent high-intent client leads for clinics, services, and brands.',
-    image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1600&q=80',
-    metric: '3.5x',
-    metricLabel: 'Average Lead Growth',
-    features: ['Technical SEO Audits', 'High-ROI Meta Ad Funnels', 'Real-Time Attribution'],
-  },
-  {
-    id: 's5',
-    badge: 'Managed IT & 24/7 Support',
-    title: 'Mission-Critical Cloud DevOps &',
-    highlight: 'Proactive System Defense',
-    description: 'Continuous uptime monitoring, cybersecurity hardening, and automated disaster recovery for businesses that never stop.',
-    image: 'https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1600&q=80',
-    metric: '99.9%',
-    metricLabel: 'SLA Uptime Guarantee',
-    features: ['24/7 Server Health Audits', 'Automated Daily Backups', 'Zero-Downtime Releases'],
+    id: 's5', badge: 'Digital Marketing',
+    title: 'SEO, Social Media &', highlight: 'Content That Compounds',
+    description: 'Organic growth systems — search visibility, social presence and content — that keep bringing customers without ad spend.',
+    image: 'https://images.unsplash.com/photo-1432888622747-4eb9a8efeb07?auto=format&fit=crop&w=1600&q=80',
+    metric: 'Organic', metricLabel: 'Long-Term Growth',
+    features: ['Technical SEO', 'Social Media Marketing', 'Email & WhatsApp'],
   },
 ];
 
@@ -119,7 +104,7 @@ export const ImageBannerSlider: React.FC<ImageBannerSliderProps> = ({
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
         
         {/* Unified Framed Slide Card */}
-        <div className="relative rounded-3xl overflow-hidden border border-white/15 shadow-2xl h-[460px] sm:h-[500px] lg:h-[520px]">
+        <div className="relative rounded-3xl overflow-hidden border border-white/15 shadow-2xl h-[540px] sm:h-[520px] lg:h-[540px]">
           
           {/* Background Slides */}
           {BANNER_SLIDES.map((slide, idx) => {
@@ -133,7 +118,7 @@ export const ImageBannerSlider: React.FC<ImageBannerSliderProps> = ({
               >
                 <img
                   src={slide.image}
-                  alt={slide.title}
+                  alt=""
                   className={`w-full h-full object-cover object-center transition-transform duration-3000 ease-out ${
                     isActive ? 'scale-105' : 'scale-100'
                   }`}
@@ -147,7 +132,7 @@ export const ImageBannerSlider: React.FC<ImageBannerSliderProps> = ({
           })}
 
           {/* Slide Content Layer */}
-          <div className="relative z-20 h-full p-6 sm:p-12 flex flex-col justify-between">
+          <div className="relative z-20 h-full p-5 sm:p-12 flex flex-col justify-between">
             {/* Top row */}
             <div className="flex items-center justify-between">
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/15 backdrop-blur-md border border-white/20 text-[#B8860B] text-xs font-bold uppercase tracking-wider">
@@ -188,12 +173,12 @@ export const ImageBannerSlider: React.FC<ImageBannerSliderProps> = ({
               </div>
 
               {/* Action Button */}
-              <div className="flex items-center gap-3">
+              <div className="flex flex-col min-[420px]:flex-row items-stretch min-[420px]:items-center gap-3">
                 <button
                   onClick={onRequestQuote}
                   className="inline-flex items-center gap-2 px-6 py-3 rounded-xl text-xs sm:text-sm font-bold text-black bg-[#B8860B] hover:bg-[#d49b0d] shadow-md transition-all cursor-pointer group active:scale-98"
                 >
-                  <span>Request Custom Solution</span>
+                  <span>Request Consultation</span>
                   <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                 </button>
 

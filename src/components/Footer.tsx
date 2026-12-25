@@ -4,7 +4,7 @@ import {
   MapPin, 
   Github, 
   Linkedin, 
-  Twitter, 
+  Youtube,
   Instagram, 
   ArrowUp,
   Lock
@@ -21,7 +21,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenAdmin }) => {
   };
 
   return (
-    <footer className="bg-[#181A1C] text-white border-t border-[#2d3136] pt-10 sm:pt-14 pb-8 sm:pb-12">
+    <footer className="bg-[#111315] text-white border-t border-[#2d3136] pt-10 sm:pt-14 pb-8 sm:pb-12">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Ordered Responsive Layout:
@@ -39,7 +39,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenAdmin }) => {
                 Connect & Social
               </h4>
               <p className="text-xs text-gray-400 mb-4 leading-relaxed max-w-md">
-                Follow our engineering open-source releases, client case studies, and technological insights.
+                Follow TechWorks for software, performance marketing, e-commerce and AI insights — from Delhi to global clients.
               </p>
               <div className="flex items-center gap-2.5 sm:gap-3 flex-wrap">
                 <a
@@ -61,20 +61,20 @@ export const Footer: React.FC<FooterProps> = ({ onOpenAdmin }) => {
                   <Linkedin className="w-4 h-4" />
                 </a>
                 <a
-                  href={COMPANY_INFO.socialLinks.twitter}
+                  href={COMPANY_INFO.socialLinks.youtube}
                   target="_blank"
                   rel="noreferrer"
                   className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-[#25282C] hover:bg-[#B8860B] text-gray-300 hover:text-white flex items-center justify-center transition-all border border-gray-700/80 hover:border-[#B8860B] shadow-xs active:scale-95"
-                  title="Twitter / X"
+                  title="YouTube — @techworks-n2h"
                 >
-                  <Twitter className="w-4 h-4" />
+                  <Youtube className="w-4 h-4" />
                 </a>
                 <a
                   href={COMPANY_INFO.socialLinks.instagram}
                   target="_blank"
                   rel="noreferrer"
                   className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-[#25282C] hover:bg-[#B8860B] text-gray-300 hover:text-white flex items-center justify-center transition-all border border-gray-700/80 hover:border-[#B8860B] shadow-xs active:scale-95"
-                  title="Instagram"
+                  title="Instagram — @the_tech_works"
                 >
                   <Instagram className="w-4 h-4" />
                 </a>
@@ -124,7 +124,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenAdmin }) => {
               <h4 className="text-xs font-bold uppercase tracking-wider text-gray-300 mb-3.5 pb-2 border-b border-gray-800/80">
                 Core Capabilities
               </h4>
-              <ul className="grid grid-cols-1 gap-2.5 text-xs text-gray-400">
+              <ul className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2.5 text-xs text-gray-400">
                 {SERVICES.map((svc) => (
                   <li key={svc.id}>
                     <a 
@@ -150,6 +150,12 @@ export const Footer: React.FC<FooterProps> = ({ onOpenAdmin }) => {
                 </li>
                 <li>
                   <a href="#services" className="hover:text-[#B8860B] transition-colors block py-0.5">Services</a>
+                </li>
+                <li>
+                  <a href="#performance-marketing" className="hover:text-[#B8860B] transition-colors block py-0.5">Performance Marketing</a>
+                </li>
+                <li>
+                  <a href="#ecommerce" className="hover:text-[#B8860B] transition-colors block py-0.5">E-commerce</a>
                 </li>
                 <li>
                   <a href="#projects" className="hover:text-[#B8860B] transition-colors block py-0.5">10+ Projects</a>

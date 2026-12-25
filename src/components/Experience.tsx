@@ -22,7 +22,7 @@ export const Experience: React.FC = () => {
     {
       step: '02',
       title: 'Sprint Development & Live Previews',
-      desc: 'Clean TypeScript/Kotlin code written in weekly sprints. You review interactive staging builds at each milestone.',
+      desc: 'Clean TypeScript/Kotlin code in weekly sprints — or campaign and catalogue setup for marketing and e-commerce engagements.',
     },
     {
       step: '03',
@@ -32,7 +32,7 @@ export const Experience: React.FC = () => {
     {
       step: '04',
       title: 'Launch & 24/7 Managed Support',
-      desc: 'Production deployment to Cloud / Google Play Store with active monitoring and continuous optimization.',
+      desc: 'Production deployment, campaign launch or marketplace go-live — with monitoring, reporting and continuous optimisation.',
     },
   ];
 
@@ -49,7 +49,7 @@ export const Experience: React.FC = () => {
             Why High-Growth Companies Choose TechWorks
           </h2>
           <p className="text-base sm:text-lg text-[#555555] leading-relaxed">
-            We operate like your dedicated in-house engineering squad. No outsourced layers, no technical debt—just clean code, modern architecture, and rapid execution.
+            We operate like your dedicated in-house product and growth squad. No outsourced layers, no technical debt—just clean code, honest reporting, and rapid execution.
           </p>
         </div>
 
@@ -58,7 +58,7 @@ export const Experience: React.FC = () => {
           {processSteps.map((item, idx) => (
             <div
               key={idx}
-              className="bg-white rounded-2xl p-6 border border-[#D9DDE1] hover:border-[#3A3F44] transition-all duration-300 hover:shadow-xl hover:-translate-y-1.5 relative group cursor-default"
+              className="bg-white rounded-3xl p-6 sm:p-7 border border-[#E4E7EB] hover:border-[#B8860B] shadow-sm transition-all duration-300 hover:shadow-xl hover:-translate-y-1.5 relative group cursor-default"
             >
               <div className="text-4xl font-extrabold font-mono text-[#D9DDE1] group-hover:text-[#B8860B] transition-colors duration-300 mb-4 group-hover:translate-x-1 transition-transform">
                 {item.step}
@@ -80,15 +80,15 @@ export const Experience: React.FC = () => {
               Client Testimonials & Feedback
             </h3>
             <p className="text-sm text-[#8A8F94] mt-1">
-              What founders and operational heads say about our software solutions
+              What founders and operational heads say about working with TechWorks
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-6">
             {TESTIMONIALS.map((test) => (
               <div
                 key={test.id}
-                className="bg-white rounded-2xl p-7 border border-[#D9DDE1] hover:border-[#3A3F44] shadow-xs hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between group"
+                className="bg-white rounded-3xl p-7 border border-[#E4E7EB] hover:border-[#B8860B] shadow-xs hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between group"
               >
                 <div>
                   <Quote className="w-8 h-8 text-[#B8860B] mb-4 opacity-75 group-hover:scale-110 transition-transform duration-300" />

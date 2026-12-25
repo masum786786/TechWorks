@@ -11,7 +11,7 @@ import {
   Sparkles,
   ArrowRight
 } from 'lucide-react';
-import { COMPANY_INFO, SERVICES } from '../data/mockData';
+import { COMPANY_INFO, SERVICE_DETAILS, SERVICES } from '../data/mockData';
 import { submitInquiry } from '../lib/api';
 
 interface ContactFormProps {
@@ -38,8 +38,7 @@ export const ContactForm: React.FC<ContactFormProps> = ({
   useEffect(() => {
     if (selectedServicePreset) {
       setService(selectedServicePreset);
-      // If project title was passed, prepend to description if empty
-      if (!description && selectedServicePreset.includes('Platform') || selectedServicePreset.includes('System')) {
+      if (!description && (selectedServicePreset.includes('Platform') || selectedServicePreset.includes('System'))) {
         setDescription(`Inquiry regarding building a platform similar to: ${selectedServicePreset}`);
       }
     }
@@ -63,7 +62,7 @@ export const ContactForm: React.FC<ContactFormProps> = ({
       return;
     }
     if (!description.trim() || description.trim().length < 10) {
-      setErrorMsg('Please describe what you want to build (kya banwana hai - at least 10 characters).');
+      setErrorMsg('Please describe your project or goal in at least 10 characters.');
       return;
     }
 
@@ -112,7 +111,7 @@ export const ContactForm: React.FC<ContactFormProps> = ({
             Request a Consultation & Project Quotation
           </h2>
           <p className="text-base sm:text-lg text-[#555555] leading-relaxed">
-            Tell us about your requirements—what you want to build (website, Android application, AI/LLMs system, or cloud infrastructure). Our engineering team will review and reply within 2–4 hours.
+            Tell us what you want to build or grow — software, a website or app, Meta/Google Ads, an e-commerce store or marketplace presence, AI, or digital marketing. We reply within 2–4 hours.
           </p>
         </div>
 
@@ -130,7 +129,7 @@ export const ContactForm: React.FC<ContactFormProps> = ({
                   Request Submitted Successfully!
                 </h3>
                 <p className="text-sm sm:text-base text-[#555555] max-w-md mx-auto mb-6 leading-relaxed">
-                  Thank you for reaching out to TechWorks. Our software architects in Delhi have received your requirements and will reach out to you via email or phone shortly.
+                  Thank you for reaching out to TechWorks. Our team in Delhi has received your requirements and will reach out to you via email or phone shortly.
                 </p>
                 <div className="p-4 rounded-xl bg-white border border-[#D9DDE1] max-w-sm mx-auto mb-6 text-xs text-left space-y-1 text-gray-600">
                   <div><strong>Official Communication:</strong> {COMPANY_INFO.email}</div>
@@ -212,16 +211,20 @@ export const ContactForm: React.FC<ContactFormProps> = ({
                     className="w-full px-4 py-3 rounded-xl bg-white border border-[#D9DDE1] focus:border-[#3A3F44] focus:ring-2 focus:ring-[#3A3F44]/20 outline-none text-sm text-[#222222] transition-all font-medium"
                   >
                     {SERVICES.map((s) => (
-                      <option key={s.id} value={s.title}>
-                        {s.title}
-                      </option>
+                      <option key={s.id} value={s.title}>{s.title}</option>
                     ))}
-                    <option value="Complete Custom Platform (Web + Android + AI)">
-                      Complete Custom Platform (Web + Android + AI)
+                    <optgroup label="Specific Services">
+                      {SERVICE_DETAILS.filter((d) => !SERVICES.some((s) => s.title === d.preset)).map((d) => (
+                        <option key={d.id} value={d.preset}>{d.preset}</option>
+                      ))}
+                    </optgroup>
+                    <option value="Complete Build + Grow Package (Development + Marketing)">
+                      Complete Build + Grow Package (Development + Marketing)
                     </option>
-                    <option value="Other Technical Project">
-                      Other Technical Project
-                    </option>
+                    <option value="Other Project">Other Project</option>
+                    {service && !SERVICES.some((s) => s.title === service) && !SERVICE_DETAILS.some((d) => d.preset === service) && (
+                      <option value={service}>{service}</option>
+                    )}
                   </select>
                 </div>
 
@@ -229,14 +232,14 @@ export const ContactForm: React.FC<ContactFormProps> = ({
                 <div>
                   <div className="flex items-center justify-between mb-2">
                     <label className="block text-xs font-bold uppercase tracking-wider text-[#3A3F44]">
-                      Project Description (Kya Banwana Hai?) <span className="text-red-500">*</span>
+                      Project / Goal Description <span className="text-red-500">*</span>
                     </label>
                     <span className="text-[11px] text-[#8A8F94]">Be as specific as possible</span>
                   </div>
                   <textarea
                     rows={4}
                     required
-                    placeholder="Describe your requirements: what website, Android application, inventory ERP, or AI features you want us to build..."
+                    placeholder="Describe your goal: software to build, leads or sales to generate, products to sell online, or AI features you need..."
                     value={description}
                     onChange={(e) => setDescription(e.target.value)}
                     className="w-full px-4 py-3 rounded-xl bg-white border border-[#D9DDE1] focus:border-[#3A3F44] focus:ring-2 focus:ring-[#3A3F44]/20 outline-none text-sm text-[#222222] transition-all placeholder:text-gray-400 resize-y"
@@ -308,7 +311,7 @@ export const ContactForm: React.FC<ContactFormProps> = ({
               </h3>
               
               <p className="text-sm text-gray-300 leading-relaxed mb-8">
-                Ready to elevate your business with modern web software, Android apps, or AI integration? Send us your brief directly or submit the inquiry form.
+                Ready to build, grow or sell online? Send us your brief directly or submit the inquiry form — we work with clients across India and internationally.
               </p>
 
               <div className="space-y-6 pt-2">
@@ -328,7 +331,7 @@ export const ContactForm: React.FC<ContactFormProps> = ({
                       {COMPANY_INFO.email}
                     </a>
                     <div className="text-xs text-gray-400 mt-0.5">
-                      Monitored 24/7 by engineering leads
+                      Monitored by our Delhi team
                     </div>
                   </div>
                 </div>
@@ -375,12 +378,12 @@ export const ContactForm: React.FC<ContactFormProps> = ({
                     2–4 Hours Response Guarantee
                   </h4>
                   <p className="text-xs text-[#8A8F94]">
-                    Fast technical evaluation & architecture feedback
+                    Fast evaluation of scope, timeline & next steps
                   </p>
                 </div>
               </div>
               <p className="text-xs text-[#555555] leading-relaxed">
-                When you submit the form, our technical team immediately reviews your scope, prepares initial feasibility analysis, and provides a clear breakdown of timelines and cost estimate.
+                When you submit the form, our team reviews your scope, prepares an initial feasibility analysis, and provides a clear breakdown of timelines and cost estimate.
               </p>
             </div>
 
