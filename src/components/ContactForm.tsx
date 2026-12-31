@@ -13,6 +13,7 @@ import {
 } from 'lucide-react';
 import { COMPANY_INFO, SERVICE_DETAILS, SERVICES } from '../data/mockData';
 import { submitInquiry } from '../lib/api';
+import { trackMetaLead } from '../lib/metaPixel';
 
 interface ContactFormProps {
   selectedServicePreset?: string;
@@ -79,6 +80,7 @@ export const ContactForm: React.FC<ContactFormProps> = ({
       });
 
       if (result.success) {
+        trackMetaLead({ service, email, phone });
         setSuccess(true);
         setName('');
         setEmail('');
