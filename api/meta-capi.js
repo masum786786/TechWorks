@@ -83,9 +83,10 @@ export default async function handler(req, res) {
 
     const pixelId = process.env.META_PIXEL_ID || '1724985172541585';
     const payload = { data: [event] };
-    if (process.env.META_TEST_EVENT_CODE) {
-      payload.test_event_code = process.env.META_TEST_EVENT_CODE;
-    }
+    // TEMPORARY (31 Dec 2026): CAPI testing ke liye test code hardcode hai.
+    // Testing complete hote hi ye fallback hata dena hai, warna real Lead
+    // events bhi Test Events me jayenge aur optimisation me count nahi honge.
+    payload.test_event_code = process.env.META_TEST_EVENT_CODE || 'TEST35769';
 
     const response = await fetch(
       `https://graph.facebook.com/v21.0/${pixelId}/events?access_token=${encodeURIComponent(accessToken)}`,
